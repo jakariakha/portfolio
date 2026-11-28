@@ -15,9 +15,6 @@ document.querySelectorAll('.nav-links a').forEach((link) => {
   });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
-
-
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
@@ -32,4 +29,3 @@ if (contactForm) {
     contactForm.reset();
   });
 }
-
